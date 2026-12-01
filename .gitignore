@@ -1,1 +1,16 @@
-.vercel
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local deployment and developer state
+.vercel/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
